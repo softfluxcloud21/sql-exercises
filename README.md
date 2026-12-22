@@ -1,0 +1,2 @@
+# sql-exercises
+Study notes
